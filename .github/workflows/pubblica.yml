@@ -1,0 +1,39 @@
+name: Aggiorna prezzi e pubblica il sito
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Orari UTC: in Italia circa 7:15, 9:15, 12:15, 16:15, 20:15 (un'ora in più con l'ora legale)
+    - cron: "15 6,8,11,15,19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepara il sito
+        run: |
+          mkdir -p _site
+          cp -R static/. _site/
+          cp data/auto.json _site/auto.json
+      - name: Scarica i prezzi del giorno (provincia PE)
+        run: python3 server.py --esporta _site
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

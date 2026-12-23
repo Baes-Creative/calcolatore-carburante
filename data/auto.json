@@ -1,0 +1,1524 @@
+{
+ "nota": "Consumi combinati indicativi (l/100 km; kg/100 km per il metano): WLTP per le auto recenti, stima equivalente per quelle più vecchie. Nell'uso reale sono spesso più alti del 10-20%. Puoi aggiungere o correggere voci qui.",
+ "auto": [
+  {
+   "marca": "Alfa Romeo",
+   "modello": "Giulia",
+   "versione": "2.2 Turbodiesel 160 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Alfa Romeo",
+   "modello": "Giulietta",
+   "versione": "1.6 JTDm 120 CV (2016-2020)",
+   "alimentazione": "diesel",
+   "consumo": 4.8
+  },
+  {
+   "marca": "Alfa Romeo",
+   "modello": "Giulietta",
+   "versione": "1.4 Turbo 120 CV GPL (2010-2020)",
+   "alimentazione": "gpl",
+   "consumo": 8.4
+  },
+  {
+   "marca": "Alfa Romeo",
+   "modello": "MiTo",
+   "versione": "1.3 JTDm 85 CV (2008-2018)",
+   "alimentazione": "diesel",
+   "consumo": 4.5
+  },
+  {
+   "marca": "Alfa Romeo",
+   "modello": "Stelvio",
+   "versione": "2.2 Turbodiesel 160 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Alfa Romeo",
+   "modello": "Tonale",
+   "versione": "1.5 Hybrid 130/160 CV",
+   "alimentazione": "ibrida",
+   "consumo": 6.0
+  },
+  {
+   "marca": "Alfa Romeo",
+   "modello": "Junior",
+   "versione": "1.2 Hybrid 136 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Audi",
+   "modello": "A1 Sportback",
+   "versione": "30 TFSI 110 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Audi",
+   "modello": "A3 Sportback",
+   "versione": "30 TFSI 110 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.8
+  },
+  {
+   "marca": "Audi",
+   "modello": "A3 Sportback",
+   "versione": "35 TDI 150 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Audi",
+   "modello": "A4 Avant",
+   "versione": "35 TDI 163 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.1
+  },
+  {
+   "marca": "Audi",
+   "modello": "Q2",
+   "versione": "30 TFSI 110 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.0
+  },
+  {
+   "marca": "Audi",
+   "modello": "Q3",
+   "versione": "35 TDI 150 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Audi",
+   "modello": "Q3",
+   "versione": "35 TFSI 150 CV",
+   "alimentazione": "benzina",
+   "consumo": 7.0
+  },
+  {
+   "marca": "BMW",
+   "modello": "Serie 1",
+   "versione": "118d",
+   "alimentazione": "diesel",
+   "consumo": 4.5
+  },
+  {
+   "marca": "BMW",
+   "modello": "Serie 1",
+   "versione": "118i",
+   "alimentazione": "benzina",
+   "consumo": 6.0
+  },
+  {
+   "marca": "BMW",
+   "modello": "Serie 3",
+   "versione": "320d",
+   "alimentazione": "diesel",
+   "consumo": 4.8
+  },
+  {
+   "marca": "BMW",
+   "modello": "X1",
+   "versione": "sDrive18d",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "BMW",
+   "modello": "X3",
+   "versione": "xDrive20d",
+   "alimentazione": "diesel",
+   "consumo": 6.0
+  },
+  {
+   "marca": "Citroën",
+   "modello": "C1",
+   "versione": "1.0 VTi 72 CV (2014-2022)",
+   "alimentazione": "benzina",
+   "consumo": 4.9
+  },
+  {
+   "marca": "Citroën",
+   "modello": "C3",
+   "versione": "1.2 PureTech 83 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Citroën",
+   "modello": "C3",
+   "versione": "1.5 BlueHDi 100 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.5
+  },
+  {
+   "marca": "Citroën",
+   "modello": "C3 Aircross",
+   "versione": "1.2 PureTech 110 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.0
+  },
+  {
+   "marca": "Citroën",
+   "modello": "C3 Aircross",
+   "versione": "1.5 BlueHDi 110 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Citroën",
+   "modello": "C4",
+   "versione": "1.2 PureTech 130 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Citroën",
+   "modello": "C4",
+   "versione": "1.5 BlueHDi 130 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Citroën",
+   "modello": "C5 Aircross",
+   "versione": "1.5 BlueHDi 130 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Cupra",
+   "modello": "Formentor",
+   "versione": "1.5 TSI 150 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.5
+  },
+  {
+   "marca": "Dacia",
+   "modello": "Sandero",
+   "versione": "1.0 SCe 65 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.7
+  },
+  {
+   "marca": "Dacia",
+   "modello": "Sandero",
+   "versione": "1.0 TCe 90 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Dacia",
+   "modello": "Sandero",
+   "versione": "1.0 ECO-G 100 GPL",
+   "alimentazione": "gpl",
+   "consumo": 7.1
+  },
+  {
+   "marca": "Dacia",
+   "modello": "Duster",
+   "versione": "1.0 ECO-G 100 GPL",
+   "alimentazione": "gpl",
+   "consumo": 7.6
+  },
+  {
+   "marca": "Dacia",
+   "modello": "Duster",
+   "versione": "1.5 Blue dCi 115 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.1
+  },
+  {
+   "marca": "Dacia",
+   "modello": "Duster",
+   "versione": "1.2 TCe 130 CV Hybrid",
+   "alimentazione": "ibrida",
+   "consumo": 5.7
+  },
+  {
+   "marca": "Dacia",
+   "modello": "Jogger",
+   "versione": "1.0 ECO-G 100 GPL",
+   "alimentazione": "gpl",
+   "consumo": 7.9
+  },
+  {
+   "marca": "Dacia",
+   "modello": "Jogger",
+   "versione": "1.6 Hybrid 140 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.8
+  },
+  {
+   "marca": "DR",
+   "modello": "DR 3.0",
+   "versione": "1.5 Bi-Fuel GPL 116 CV",
+   "alimentazione": "gpl",
+   "consumo": 9.0
+  },
+  {
+   "marca": "DR",
+   "modello": "DR 5.0",
+   "versione": "1.5 Bi-Fuel GPL 116 CV",
+   "alimentazione": "gpl",
+   "consumo": 9.3
+  },
+  {
+   "marca": "Fiat",
+   "modello": "500",
+   "versione": "1.0 Hybrid 70 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Fiat",
+   "modello": "500",
+   "versione": "1.2 69 CV (2007-2020)",
+   "alimentazione": "benzina",
+   "consumo": 5.5
+  },
+  {
+   "marca": "Fiat",
+   "modello": "500L",
+   "versione": "1.3 MultiJet 95 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.8
+  },
+  {
+   "marca": "Fiat",
+   "modello": "500X",
+   "versione": "1.0 FireFly 120 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.4
+  },
+  {
+   "marca": "Fiat",
+   "modello": "500X",
+   "versione": "1.3 MultiJet 95 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Fiat",
+   "modello": "600",
+   "versione": "1.2 Hybrid 100 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Doblò",
+   "versione": "1.6 MultiJet 105 CV (2010-2022)",
+   "alimentazione": "diesel",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Grande Panda",
+   "versione": "1.2 Hybrid 110 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Panda",
+   "versione": "1.0 Hybrid 70 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Panda",
+   "versione": "1.2 69 CV (2012-2020)",
+   "alimentazione": "benzina",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Panda",
+   "versione": "1.2 EasyPower GPL",
+   "alimentazione": "gpl",
+   "consumo": 7.6
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Panda",
+   "versione": "0.9 TwinAir Natural Power (metano)",
+   "alimentazione": "metano",
+   "consumo": 4.0
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Panda",
+   "versione": "1.3 MultiJet 95 CV (2012-2020)",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Punto",
+   "versione": "1.2 69 CV (2012-2018)",
+   "alimentazione": "benzina",
+   "consumo": 6.0
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Punto",
+   "versione": "1.4 Easypower GPL (2012-2018)",
+   "alimentazione": "gpl",
+   "consumo": 8.2
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Punto",
+   "versione": "1.3 MultiJet 75/95 CV (2012-2018)",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Punto",
+   "versione": "1.4 Natural Power (metano) (2012-2018)",
+   "alimentazione": "metano",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Qubo",
+   "versione": "1.3 MultiJet 80/95 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Tipo",
+   "versione": "1.4 95 CV (2016-2020)",
+   "alimentazione": "benzina",
+   "consumo": 6.8
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Tipo",
+   "versione": "1.6 MultiJet 120/130 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Fiat",
+   "modello": "Tipo",
+   "versione": "1.5 Hybrid 130 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.5
+  },
+  {
+   "marca": "Ford",
+   "modello": "C-Max",
+   "versione": "1.0 EcoBoost 125 CV (2015-2019)",
+   "alimentazione": "benzina",
+   "consumo": 6.3
+  },
+  {
+   "marca": "Ford",
+   "modello": "C-Max",
+   "versione": "1.5 TDCi 120 CV (2015-2019)",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Ford",
+   "modello": "EcoSport",
+   "versione": "1.0 EcoBoost 125 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.3
+  },
+  {
+   "marca": "Ford",
+   "modello": "Fiesta",
+   "versione": "1.0 EcoBoost 100 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Ford",
+   "modello": "Fiesta",
+   "versione": "1.0 EcoBoost Hybrid 125 CV (2020-2023)",
+   "alimentazione": "ibrida",
+   "consumo": 5.2
+  },
+  {
+   "marca": "Ford",
+   "modello": "Fiesta",
+   "versione": "1.1 75 CV GPL (2018-2023)",
+   "alimentazione": "gpl",
+   "consumo": 7.4
+  },
+  {
+   "marca": "Ford",
+   "modello": "Focus",
+   "versione": "1.0 EcoBoost 100 CV (2011-2018)",
+   "alimentazione": "benzina",
+   "consumo": 5.8
+  },
+  {
+   "marca": "Ford",
+   "modello": "Focus",
+   "versione": "1.0 EcoBoost 125 CV (2011-2018)",
+   "alimentazione": "benzina",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Ford",
+   "modello": "Focus",
+   "versione": "1.0 EcoBoost 125 CV (2018-2020)",
+   "alimentazione": "benzina",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Ford",
+   "modello": "Focus",
+   "versione": "1.0 EcoBoost Hybrid 125 CV (2020-)",
+   "alimentazione": "ibrida",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Ford",
+   "modello": "Focus",
+   "versione": "1.0 EcoBoost Hybrid 155 CV (2020-)",
+   "alimentazione": "ibrida",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Ford",
+   "modello": "Focus",
+   "versione": "1.5 EcoBoost 150 CV (2018-2022)",
+   "alimentazione": "benzina",
+   "consumo": 6.5
+  },
+  {
+   "marca": "Ford",
+   "modello": "Focus",
+   "versione": "1.5 TDCi 120 CV (2015-2018)",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Ford",
+   "modello": "Focus",
+   "versione": "1.5 EcoBlue 120 CV (2018-)",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Ford",
+   "modello": "Focus",
+   "versione": "2.0 EcoBlue 150 CV (2018-)",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Ford",
+   "modello": "Kuga",
+   "versione": "1.5 EcoBlue 120 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Ford",
+   "modello": "Kuga",
+   "versione": "2.5 Full Hybrid 190 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Ford",
+   "modello": "Kuga",
+   "versione": "1.5 EcoBoost 150 CV",
+   "alimentazione": "benzina",
+   "consumo": 7.0
+  },
+  {
+   "marca": "Ford",
+   "modello": "Puma",
+   "versione": "1.0 EcoBoost Hybrid 125 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Ford",
+   "modello": "Puma",
+   "versione": "1.0 EcoBoost Hybrid 155 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Honda",
+   "modello": "Civic",
+   "versione": "2.0 e:HEV 184 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.8
+  },
+  {
+   "marca": "Honda",
+   "modello": "Jazz",
+   "versione": "1.5 e:HEV 109 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.5
+  },
+  {
+   "marca": "Honda",
+   "modello": "HR-V",
+   "versione": "1.5 e:HEV 131 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Hyundai",
+   "modello": "i10",
+   "versione": "1.0 MPI 67 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.1
+  },
+  {
+   "marca": "Hyundai",
+   "modello": "i10",
+   "versione": "1.0 MPI GPL (2014-2019)",
+   "alimentazione": "gpl",
+   "consumo": 6.9
+  },
+  {
+   "marca": "Hyundai",
+   "modello": "i20",
+   "versione": "1.0 T-GDI 100 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Hyundai",
+   "modello": "i30",
+   "versione": "1.0 T-GDI 120 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.7
+  },
+  {
+   "marca": "Hyundai",
+   "modello": "i30",
+   "versione": "1.6 CRDi 115/136 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Hyundai",
+   "modello": "Kona",
+   "versione": "1.6 GDI Hybrid 141 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.8
+  },
+  {
+   "marca": "Hyundai",
+   "modello": "Kona",
+   "versione": "1.0 T-GDI 120 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.2
+  },
+  {
+   "marca": "Hyundai",
+   "modello": "Tucson",
+   "versione": "1.6 CRDi 136 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.5
+  },
+  {
+   "marca": "Hyundai",
+   "modello": "Tucson",
+   "versione": "1.6 T-GDI HEV 230 CV",
+   "alimentazione": "ibrida",
+   "consumo": 6.0
+  },
+  {
+   "marca": "Jeep",
+   "modello": "Avenger",
+   "versione": "1.2 Turbo 100 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.7
+  },
+  {
+   "marca": "Jeep",
+   "modello": "Avenger",
+   "versione": "1.2 e-Hybrid 100 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.2
+  },
+  {
+   "marca": "Jeep",
+   "modello": "Compass",
+   "versione": "1.6 MultiJet 130 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Jeep",
+   "modello": "Compass",
+   "versione": "1.5 e-Hybrid 130 CV",
+   "alimentazione": "ibrida",
+   "consumo": 6.1
+  },
+  {
+   "marca": "Jeep",
+   "modello": "Renegade",
+   "versione": "1.0 T3 120 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.5
+  },
+  {
+   "marca": "Jeep",
+   "modello": "Renegade",
+   "versione": "1.6 MultiJet 130 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Kia",
+   "modello": "Ceed",
+   "versione": "1.0 T-GDi 120 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Kia",
+   "modello": "Ceed",
+   "versione": "1.6 CRDi 136 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Kia",
+   "modello": "Niro",
+   "versione": "1.6 GDi HEV 141 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.4
+  },
+  {
+   "marca": "Kia",
+   "modello": "Picanto",
+   "versione": "1.0 MPI 67 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Kia",
+   "modello": "Picanto",
+   "versione": "1.0 GPL",
+   "alimentazione": "gpl",
+   "consumo": 6.7
+  },
+  {
+   "marca": "Kia",
+   "modello": "Rio",
+   "versione": "1.0 T-GDi 100 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Kia",
+   "modello": "Sportage",
+   "versione": "1.6 CRDi 136 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Kia",
+   "modello": "Sportage",
+   "versione": "1.6 T-GDi HEV 230 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Kia",
+   "modello": "Stonic",
+   "versione": "1.0 T-GDi 100 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Kia",
+   "modello": "Stonic",
+   "versione": "1.2 GPL 84 CV",
+   "alimentazione": "gpl",
+   "consumo": 7.5
+  },
+  {
+   "marca": "Lancia",
+   "modello": "Ypsilon",
+   "versione": "1.0 Hybrid 70 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Lancia",
+   "modello": "Ypsilon",
+   "versione": "1.2 69 CV (2011-2020)",
+   "alimentazione": "benzina",
+   "consumo": 5.8
+  },
+  {
+   "marca": "Lancia",
+   "modello": "Ypsilon",
+   "versione": "1.2 EcoChic GPL",
+   "alimentazione": "gpl",
+   "consumo": 6.9
+  },
+  {
+   "marca": "Lancia",
+   "modello": "Ypsilon",
+   "versione": "0.9 TwinAir EcoChic (metano)",
+   "alimentazione": "metano",
+   "consumo": 4.0
+  },
+  {
+   "marca": "Lancia",
+   "modello": "Ypsilon",
+   "versione": "1.3 MultiJet 95 CV (2011-2018)",
+   "alimentazione": "diesel",
+   "consumo": 4.4
+  },
+  {
+   "marca": "Land Rover",
+   "modello": "Range Rover Evoque",
+   "versione": "D165 mild hybrid",
+   "alimentazione": "diesel",
+   "consumo": 6.3
+  },
+  {
+   "marca": "Mazda",
+   "modello": "Mazda2",
+   "versione": "1.5 Skyactiv-G 90 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Mazda",
+   "modello": "Mazda3",
+   "versione": "2.0 e-Skyactiv G 122 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Mazda",
+   "modello": "CX-30",
+   "versione": "2.0 e-Skyactiv G 122 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.2
+  },
+  {
+   "marca": "Mazda",
+   "modello": "CX-5",
+   "versione": "2.2 Skyactiv-D 150 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.7
+  },
+  {
+   "marca": "Mercedes-Benz",
+   "modello": "Classe A",
+   "versione": "A 180 d",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Mercedes-Benz",
+   "modello": "Classe A",
+   "versione": "A 180",
+   "alimentazione": "benzina",
+   "consumo": 6.0
+  },
+  {
+   "marca": "Mercedes-Benz",
+   "modello": "Classe B",
+   "versione": "B 180 d",
+   "alimentazione": "diesel",
+   "consumo": 4.8
+  },
+  {
+   "marca": "Mercedes-Benz",
+   "modello": "Classe C",
+   "versione": "C 220 d",
+   "alimentazione": "diesel",
+   "consumo": 5.1
+  },
+  {
+   "marca": "Mercedes-Benz",
+   "modello": "GLA",
+   "versione": "GLA 200 d",
+   "alimentazione": "diesel",
+   "consumo": 5.3
+  },
+  {
+   "marca": "MG",
+   "modello": "MG3",
+   "versione": "1.5 Hybrid+",
+   "alimentazione": "ibrida",
+   "consumo": 4.4
+  },
+  {
+   "marca": "MG",
+   "modello": "ZS",
+   "versione": "1.5 VTi-tech 106 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.9
+  },
+  {
+   "marca": "MG",
+   "modello": "ZS",
+   "versione": "1.5 Hybrid+ 197 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.0
+  },
+  {
+   "marca": "MG",
+   "modello": "HS",
+   "versione": "1.5 T-GDI 162 CV",
+   "alimentazione": "benzina",
+   "consumo": 8.0
+  },
+  {
+   "marca": "Mini",
+   "modello": "Cooper",
+   "versione": "1.5 136 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.7
+  },
+  {
+   "marca": "Mini",
+   "modello": "Countryman",
+   "versione": "Cooper D 150 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.2
+  },
+  {
+   "marca": "Mitsubishi",
+   "modello": "Space Star",
+   "versione": "1.2 71 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.1
+  },
+  {
+   "marca": "Nissan",
+   "modello": "Juke",
+   "versione": "1.0 DIG-T 114 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.8
+  },
+  {
+   "marca": "Nissan",
+   "modello": "Juke",
+   "versione": "1.6 Hybrid 143 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.1
+  },
+  {
+   "marca": "Nissan",
+   "modello": "Micra",
+   "versione": "1.0 IG-T 92 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.5
+  },
+  {
+   "marca": "Nissan",
+   "modello": "Qashqai",
+   "versione": "1.3 DIG-T Mild Hybrid 140 CV",
+   "alimentazione": "ibrida",
+   "consumo": 6.3
+  },
+  {
+   "marca": "Nissan",
+   "modello": "Qashqai",
+   "versione": "1.5 dCi 115 CV (2018-2021)",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Opel",
+   "modello": "Astra",
+   "versione": "1.2 Turbo 110/130 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Opel",
+   "modello": "Astra",
+   "versione": "1.5 Diesel 130 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Opel",
+   "modello": "Astra",
+   "versione": "1.6 CDTi 110 CV (2015-2019)",
+   "alimentazione": "diesel",
+   "consumo": 4.7
+  },
+  {
+   "marca": "Opel",
+   "modello": "Corsa",
+   "versione": "1.2 75 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Opel",
+   "modello": "Corsa",
+   "versione": "1.2 Turbo 100 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.5
+  },
+  {
+   "marca": "Opel",
+   "modello": "Corsa",
+   "versione": "1.2 GPL Tech",
+   "alimentazione": "gpl",
+   "consumo": 7.4
+  },
+  {
+   "marca": "Opel",
+   "modello": "Corsa",
+   "versione": "1.3 CDTi 75/95 CV (2014-2019)",
+   "alimentazione": "diesel",
+   "consumo": 4.5
+  },
+  {
+   "marca": "Opel",
+   "modello": "Crossland",
+   "versione": "1.2 Turbo 110 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.0
+  },
+  {
+   "marca": "Opel",
+   "modello": "Grandland",
+   "versione": "1.5 Diesel 130 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Opel",
+   "modello": "Mokka",
+   "versione": "1.2 Turbo 130 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "108",
+   "versione": "1.0 VTi 72 CV",
+   "alimentazione": "benzina",
+   "consumo": 4.9
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "208",
+   "versione": "1.2 PureTech 75/100 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.5
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "208",
+   "versione": "1.5 BlueHDi 100 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.4
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "208",
+   "versione": "1.2 Hybrid 100 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.7
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "2008",
+   "versione": "1.2 PureTech 130 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.0
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "2008",
+   "versione": "1.5 BlueHDi 110/130 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "308",
+   "versione": "1.2 PureTech 130 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "308",
+   "versione": "1.5 BlueHDi 130 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "3008",
+   "versione": "1.2 PureTech 130 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.5
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "3008",
+   "versione": "1.5 BlueHDi 130 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.2
+  },
+  {
+   "marca": "Peugeot",
+   "modello": "5008",
+   "versione": "1.5 BlueHDi 130 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.5
+  },
+  {
+   "marca": "Renault",
+   "modello": "Arkana",
+   "versione": "1.6 E-Tech Full Hybrid 145 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.9
+  },
+  {
+   "marca": "Renault",
+   "modello": "Austral",
+   "versione": "1.2 E-Tech Full Hybrid 200 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Renault",
+   "modello": "Captur",
+   "versione": "1.0 TCe 90 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.8
+  },
+  {
+   "marca": "Renault",
+   "modello": "Captur",
+   "versione": "1.0 TCe 100 GPL",
+   "alimentazione": "gpl",
+   "consumo": 7.7
+  },
+  {
+   "marca": "Renault",
+   "modello": "Captur",
+   "versione": "1.3 TCe 140 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.2
+  },
+  {
+   "marca": "Renault",
+   "modello": "Captur",
+   "versione": "1.6 E-Tech Full Hybrid 145 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.8
+  },
+  {
+   "marca": "Renault",
+   "modello": "Clio",
+   "versione": "1.0 TCe 90 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Renault",
+   "modello": "Clio",
+   "versione": "1.0 TCe 100 GPL",
+   "alimentazione": "gpl",
+   "consumo": 7.0
+  },
+  {
+   "marca": "Renault",
+   "modello": "Clio",
+   "versione": "1.5 dCi 90 CV (2012-2019)",
+   "alimentazione": "diesel",
+   "consumo": 4.3
+  },
+  {
+   "marca": "Renault",
+   "modello": "Clio",
+   "versione": "E-Tech Full Hybrid 145 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.2
+  },
+  {
+   "marca": "Renault",
+   "modello": "Mégane",
+   "versione": "1.3 TCe 140 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.2
+  },
+  {
+   "marca": "Renault",
+   "modello": "Mégane",
+   "versione": "1.5 Blue dCi 115 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.8
+  },
+  {
+   "marca": "Renault",
+   "modello": "Twingo",
+   "versione": "1.0 SCe 65 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Seat",
+   "modello": "Arona",
+   "versione": "1.0 TSI 110 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Seat",
+   "modello": "Ateca",
+   "versione": "2.0 TDI 150 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Seat",
+   "modello": "Ibiza",
+   "versione": "1.0 TSI 95 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Seat",
+   "modello": "Leon",
+   "versione": "1.5 TSI 130 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.7
+  },
+  {
+   "marca": "Seat",
+   "modello": "Leon",
+   "versione": "2.0 TDI 115/150 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Seat",
+   "modello": "Leon",
+   "versione": "1.5 TGI (metano)",
+   "alimentazione": "metano",
+   "consumo": 3.9
+  },
+  {
+   "marca": "Skoda",
+   "modello": "Fabia",
+   "versione": "1.0 TSI 95 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Skoda",
+   "modello": "Kamiq",
+   "versione": "1.0 TSI 110 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Skoda",
+   "modello": "Karoq",
+   "versione": "2.0 TDI 150 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Skoda",
+   "modello": "Octavia",
+   "versione": "1.5 TSI 150 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.9
+  },
+  {
+   "marca": "Skoda",
+   "modello": "Octavia",
+   "versione": "2.0 TDI 115/150 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.4
+  },
+  {
+   "marca": "Skoda",
+   "modello": "Scala",
+   "versione": "1.0 TSI 110 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Smart",
+   "modello": "ForTwo",
+   "versione": "1.0 71 CV (2014-2019)",
+   "alimentazione": "benzina",
+   "consumo": 4.9
+  },
+  {
+   "marca": "Suzuki",
+   "modello": "Ignis",
+   "versione": "1.2 Hybrid 83 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.9
+  },
+  {
+   "marca": "Suzuki",
+   "modello": "Swift",
+   "versione": "1.2 Hybrid 83 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.4
+  },
+  {
+   "marca": "Suzuki",
+   "modello": "S-Cross",
+   "versione": "1.4 Hybrid 129 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.8
+  },
+  {
+   "marca": "Suzuki",
+   "modello": "Vitara",
+   "versione": "1.4 Hybrid 129 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.7
+  },
+  {
+   "marca": "Toyota",
+   "modello": "Aygo",
+   "versione": "1.0 VVT-i 72 CV (2014-2021)",
+   "alimentazione": "benzina",
+   "consumo": 4.9
+  },
+  {
+   "marca": "Toyota",
+   "modello": "Aygo X",
+   "versione": "1.0 VVT-i 72 CV",
+   "alimentazione": "benzina",
+   "consumo": 4.9
+  },
+  {
+   "marca": "Toyota",
+   "modello": "Yaris",
+   "versione": "1.5 Hybrid 100 CV (2012-2020)",
+   "alimentazione": "ibrida",
+   "consumo": 4.3
+  },
+  {
+   "marca": "Toyota",
+   "modello": "Yaris",
+   "versione": "1.5 Hybrid 116 CV (2020-)",
+   "alimentazione": "ibrida",
+   "consumo": 3.9
+  },
+  {
+   "marca": "Toyota",
+   "modello": "Yaris",
+   "versione": "1.0 VVT-i 72 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.1
+  },
+  {
+   "marca": "Toyota",
+   "modello": "Yaris Cross",
+   "versione": "1.5 Hybrid 116 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.5
+  },
+  {
+   "marca": "Toyota",
+   "modello": "Auris",
+   "versione": "1.8 Hybrid 136 CV (2012-2018)",
+   "alimentazione": "ibrida",
+   "consumo": 4.6
+  },
+  {
+   "marca": "Toyota",
+   "modello": "Corolla",
+   "versione": "1.8 Hybrid 122/140 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.5
+  },
+  {
+   "marca": "Toyota",
+   "modello": "Corolla",
+   "versione": "2.0 Hybrid 184/196 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.9
+  },
+  {
+   "marca": "Toyota",
+   "modello": "C-HR",
+   "versione": "1.8 Hybrid 122/140 CV",
+   "alimentazione": "ibrida",
+   "consumo": 4.8
+  },
+  {
+   "marca": "Toyota",
+   "modello": "RAV4",
+   "versione": "2.5 Hybrid 218 CV",
+   "alimentazione": "ibrida",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "up!",
+   "versione": "1.0 65 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "up!",
+   "versione": "1.0 eco up! (metano)",
+   "alimentazione": "metano",
+   "consumo": 3.6
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Polo",
+   "versione": "1.0 80 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Polo",
+   "versione": "1.0 TSI 95 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Polo",
+   "versione": "1.0 TGI (metano)",
+   "alimentazione": "metano",
+   "consumo": 3.7
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Polo",
+   "versione": "1.6 TDI 95 CV (2017-2021)",
+   "alimentazione": "diesel",
+   "consumo": 4.5
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "T-Cross",
+   "versione": "1.0 TSI 95/110 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.7
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Taigo",
+   "versione": "1.0 TSI 95/110 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.6
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Golf",
+   "versione": "1.0 TSI 110 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.4
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Golf",
+   "versione": "1.5 TSI 130/150 CV",
+   "alimentazione": "benzina",
+   "consumo": 5.8
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Golf",
+   "versione": "1.6 TDI 115 CV (2017-2020)",
+   "alimentazione": "diesel",
+   "consumo": 4.7
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Golf",
+   "versione": "2.0 TDI 115/150 CV",
+   "alimentazione": "diesel",
+   "consumo": 4.5
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Golf",
+   "versione": "1.5 TGI (metano)",
+   "alimentazione": "metano",
+   "consumo": 4.0
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "T-Roc",
+   "versione": "1.0 TSI 115 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.1
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "T-Roc",
+   "versione": "1.5 TSI 150 CV",
+   "alimentazione": "benzina",
+   "consumo": 6.4
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "T-Roc",
+   "versione": "2.0 TDI 115/150 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.3
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Tiguan",
+   "versione": "2.0 TDI 150 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.8
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Tiguan",
+   "versione": "1.5 TSI 150 CV",
+   "alimentazione": "benzina",
+   "consumo": 7.0
+  },
+  {
+   "marca": "Volkswagen",
+   "modello": "Passat Variant",
+   "versione": "2.0 TDI 150 CV",
+   "alimentazione": "diesel",
+   "consumo": 5.0
+  },
+  {
+   "marca": "Volvo",
+   "modello": "XC40",
+   "versione": "B3 mild hybrid 163 CV",
+   "alimentazione": "ibrida",
+   "consumo": 7.2
+  },
+  {
+   "marca": "Volvo",
+   "modello": "XC60",
+   "versione": "B4 diesel mild hybrid 197 CV",
+   "alimentazione": "diesel",
+   "consumo": 6.0
+  }
+ ]
+}

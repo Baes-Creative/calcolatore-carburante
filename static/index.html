@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0c0e12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Carburante">
+  <title>Calcolatore costi carburante</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="occhiello"><span class="pallino"></span> Prezzi di oggi · provincia di Pescara</p>
+      <h1>Quanto costa<br><span>il viaggio?</span></h1>
+      <p class="sottotitolo">Carburante e autostrada per il tuo tragitto, calcolati con l'auto che guidi.</p>
+      <div class="ticker" id="ticker" aria-label="Prezzi medi di oggi">
+        <span class="ticker-vuoto">Carico i prezzi del Ministero…</span>
+      </div>
+    </header>
+
+    <form id="modulo" autocomplete="off" novalidate>
+      <section class="scheda">
+        <h2><span class="passo">1</span> La tua auto</h2>
+
+        <div id="preferite" class="preferite" hidden>
+          <p class="etichetta">Preferite</p>
+          <div class="chips"></div>
+        </div>
+
+        <label class="campo campo-ricerca">
+          <span class="etichetta">Cerca modello</span>
+          <span class="input-icona">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="cerca-auto" type="search" placeholder="es. Ford Focus 1.0 EcoBoost 125" enterkeyhint="search">
+          </span>
+          <ul class="suggerimenti" hidden></ul>
+        </label>
+
+        <div class="griglia">
+          <label class="campo">
+            <span class="etichetta">Alimentazione</span>
+            <select id="carburante">
+              <option value="Benzina">Benzina</option>
+              <option value="Gasolio">Diesel</option>
+              <option value="GPL">GPL</option>
+              <option value="Metano">Metano</option>
+            </select>
+          </label>
+          <label class="campo">
+            <span class="etichetta">Consumo medio</span>
+            <span class="input-unita">
+              <input id="consumo" type="number" inputmode="decimal" min="1" max="30" step="0.1" placeholder="5,9">
+              <span id="unita-consumo">l/100 km</span>
+            </span>
+          </label>
+        </div>
+
+        <div class="riga-azioni">
+          <div class="segmentato" role="radiogroup" aria-label="Rifornimento">
+            <label><input type="radio" name="modo" value="self" checked><span>Self</span></label>
+            <label><input type="radio" name="modo" value="servito"><span>Servito</span></label>
+          </div>
+          <button type="button" id="salva-preferita" class="secondario">☆ Salva tra le preferite</button>
+        </div>
+        <p class="aiuto">Il consumo è quello di omologazione: se il computer di bordo ti dà un valore diverso, scrivi quello. Auto non in elenco? Scegli l'alimentazione e inserisci il consumo a mano.</p>
+      </section>
+
+      <section class="scheda">
+        <h2><span class="passo">2</span> Il percorso</h2>
+        <div class="tragitto">
+          <div class="tappe" aria-hidden="true"><span class="tappa a">A</span><span class="linea"></span><span class="tappa b">B</span></div>
+          <div class="campi-tragitto">
+            <label class="campo campo-luogo">
+              <span class="etichetta">Partenza</span>
+              <input id="partenza" type="text" placeholder="es. Piazza Salotto, Pescara">
+              <ul class="suggerimenti" hidden></ul>
+            </label>
+            <label class="campo campo-luogo">
+              <span class="etichetta">Arrivo</span>
+              <input id="arrivo" type="text" placeholder="es. L'Aquila">
+              <ul class="suggerimenti" hidden></ul>
+            </label>
+          </div>
+          <button type="button" id="inverti" class="tondo" aria-label="Inverti partenza e arrivo" title="Inverti partenza e arrivo">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16m0 0-3-3m3 3 3-3M17 20V4m0 0-3 3m3-3 3 3"/></svg>
+          </button>
+        </div>
+
+        <div class="riga-azioni">
+          <div class="segmentato" role="radiogroup" aria-label="Tipo di viaggio">
+            <label><input type="radio" name="viaggio" value="andata" checked><span>Solo andata</span></label>
+            <label><input type="radio" name="viaggio" value="ritorno"><span>Andata e ritorno</span></label>
+          </div>
+          <div class="persone">
+            <span class="etichetta">Persone</span>
+            <div class="stepper">
+              <button type="button" class="tondo piccolo" data-delta="-1" aria-label="Una persona in meno">−</button>
+              <input id="persone" type="number" min="1" max="9" value="1" inputmode="numeric" aria-label="Persone che dividono la spesa">
+              <button type="button" class="tondo piccolo" data-delta="1" aria-label="Una persona in più">+</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <button type="submit" id="calcola" class="cta">Calcola il costo</button>
+      <p id="errore" class="errore" role="alert" hidden></p>
+    </form>
+
+    <section id="risultato" class="risultato" hidden aria-live="polite">
+      <div class="totali">
+        <div class="totale carburante">
+          <p class="totale-etichetta">Solo carburante</p>
+          <p class="totale-cifra" id="r-carburante"></p>
+          <p class="totale-persona" id="r-carburante-persona" hidden></p>
+        </div>
+        <div class="totale autostrada">
+          <p class="totale-etichetta">Con autostrada</p>
+          <p class="totale-cifra" id="r-totale"></p>
+          <p class="totale-persona" id="r-totale-persona" hidden></p>
+        </div>
+      </div>
+
+      <div class="scheda pedaggio">
+        <div class="pedaggio-testa">
+          <div>
+            <h3><span class="cartello">A</span> Pedaggi autostradali</h3>
+            <p class="aiuto" id="r-tratte"></p>
+          </div>
+          <label class="campo campo-pedaggio">
+            <span class="etichetta">Importo</span>
+            <span class="input-unita">
+              <input id="pedaggio" type="number" inputmode="decimal" min="0" step="0.1">
+              <span>€</span>
+            </span>
+          </label>
+        </div>
+        <p class="aiuto">È una stima basata sui chilometri percorsi in autostrada. Se conosci l'importo esatto, correggilo: i totali si aggiornano subito.</p>
+      </div>
+
+      <dl class="dettagli">
+        <div><dt>Distanza</dt><dd id="r-km"></dd></div>
+        <div><dt>Durata</dt><dd id="r-durata"></dd></div>
+        <div><dt>Carburante</dt><dd id="r-quantita"></dd></div>
+        <div><dt>Prezzo medio</dt><dd id="r-prezzo"></dd></div>
+      </dl>
+      <p class="aiuto nota" id="r-nota"></p>
+    </section>
+
+    <section class="scheda" id="pannello-prezzi">
+      <h2>Prezzi medi a Pescara e provincia</h2>
+      <div class="prezzi" id="prezzi"></div>
+      <p class="aiuto" id="prezzi-stato">Caricamento dei prezzi dal Ministero…</p>
+      <div id="economici"></div>
+    </section>
+
+    <footer>
+      Prezzi: open data MIMIT – Osservaprezzi carburanti · Percorsi: © OpenStreetMap, OSRM<br>
+      Pedaggi e consumi sono stime indicative.
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
